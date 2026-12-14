@@ -1,0 +1,34 @@
+{
+	"name": "obsidian-hepburn-macrons",
+	"version": "1.0.0",
+	"description": "Obsidian plugin to convert Hepburn romanization macron shortcuts (e.g. -o to ō) via Ctrl+Space.",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"lint": "eslint .",
+		"test": "node --test tests/macron.test.ts",
+		"version": "node version-bump.mjs && git add manifest.json versions.json"
+	},
+	"keywords": [
+		"obsidian",
+		"obsidian-plugin",
+		"hepburn",
+		"macron",
+		"japanese",
+		"romaji"
+	],
+	"author": "Valyrian-Sol",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^22.20.8",
+		"esbuild": "^0.28.2",
+		"eslint": "^9.39.5",
+		"eslint-plugin-obsidianmd": "^0.6.0",
+		"globals": "^17.15.0",
+		"obsidian": "^1.16.0",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.75.0"
+	}
+}

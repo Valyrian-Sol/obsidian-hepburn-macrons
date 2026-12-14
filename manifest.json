@@ -1,0 +1,10 @@
+{
+	"id": "hepburn-macrons",
+	"name": "Hepburn Macrons",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Convert Hepburn romanization macron shortcuts like -o to ō at the cursor or within selections.",
+	"author": "Valyrian-Sol",
+	"authorUrl": "https://github.com/Valyrian-Sol",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,21 @@
+# Editor / IDE
+.vscode
+*.iml
+.idea
+
+# Dependencies
+node_modules
+
+# Build artifacts (upload main.js to GitHub Releases)
+main.js
+*.map
+
+# Obsidian local plugin data
+data.json
+
+# OS files
+.DS_Store
+
+# Environment files
+.env
+.env.*
