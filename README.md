@@ -1,4 +1,6 @@
 # Hepburn Macrons
+> **🤖 Note (AI Project):** This project was conceived and created with the help of artificial intelligence (AI-assisted development).
+
 
 An Obsidian plugin to insert Hepburn romanization macrons (`ā, ē, ī, ō, ū` / `Ā, Ē, Ī, Ō, Ū`) quickly while typing, using `Ctrl+Space` (`Strg+Leerzeichen`).
 
